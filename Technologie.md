@@ -2,6 +2,7 @@
 **Do obgadania, więc dodawajcie także propozycje**
 
 ## Frontend
+- MaterializeCSS? 
 
 ## Backend
 - Typescript
