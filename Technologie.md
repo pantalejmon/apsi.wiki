@@ -5,7 +5,7 @@
 - MaterializeCSS? 
 
 ## Backend
-- Typescript
+- TypeScript
 - ExpressJs
 - Mocha
 - PostreSQL?
