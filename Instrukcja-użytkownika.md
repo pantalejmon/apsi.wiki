@@ -32,7 +32,6 @@ W celu sprawdzenia danych dotyczących naszego profilu należy:
 2. przeniesiemy zostaniemy na stronę zawierającą wszystkie dane dotyczące aktualnie zalogowanego profilu
 
 ## Pacjent
-
 ### Zapisywanie się na wizytę do lekarza
 W celu zapisania się na wizytę należy:
 1. z menu nawigacyjnego wybrać element **Zarejestruj wizytę**
@@ -47,5 +46,23 @@ W celu przejrzenia wizyt, na które zapisany jest użytkownik należy:
 2. wyświetlona zostanie lista wszystkich wizyt użytkownika wraz z datą oraz informacją dotyczącą lekarza
 
 ## Lekarz
+### Przeglądanie umówionych wizyt
+W celu przejrzenia umówionych aktualnie pacjentów należy:
+1. z menu nawigacyjnego wybrać element **Twoje terminy**
+2. wyświetlony zostanie interaktywny kalendarz zawierający umówionych na wizyty pacjentów
+* do zmiany aktualnie wyświetlanego tygodnia służą dwa przyciski znajdujące się w prawym górnym rogu kalendarza z ikonami **<** oraz **>**, które pozwalają przejść odpowiednio do poprzedniego oraz następnego tygodnia.
+* znajdujący się w prawym górnym rogu kalendarza przycisk **Dziś** pozwala na szybkie przejście do bieżącego tygodnia, niezależnie od aktualnie wyświetlanego w kalendarzu tygodnia.
+
+### Przeglądanie bazy pacjentów
+W celu wyświetlenia bazy zapisanych pacjentów należy:
+1. z menu nawigacyjnego wybrać element **Baza pacjentów**
+2. wyświetlona zostanie lista zawierająca zapisanych pacjentów wraz z ich danymi
 
 ### Zapisywanie pacjenta na wizytę
+W celu zapisania pacjenta na wizytę należy:
+1. z menu nawigacyjnego wybrać element **Baza pacjentów**
+2. znaleźć lekarza, którego chcemy zapisać na wizytę i kliknąć w odpowiadający mu wiersz
+3. wyświetlony zostanie formularz zapisu na wizytę, który należy wypełnić poprawnymi danymi
+4. nacisnąć przycisk **Zarejestruj wizytę**
+5. po tej czynności pojawi się komunikat informujący o pomyślnym zarejestrowaniu wizyty lub błędnym wypełnieniu formularza.  
+W przypadku błędnego wypełnienia formularza należy poprawić wprowadzone dane i ponownie wybrać przycisk **Zarejestruj wizytę**
