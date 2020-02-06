@@ -1,6 +1,4 @@
 # Technologie użyte w projekcie
-Platforma : Web
-
 ## Frontend
 ### Języki programowania/opisu
 - [JavaScript](https://www.w3schools.com/js/)
