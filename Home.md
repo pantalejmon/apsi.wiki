@@ -1,1 +1,1 @@
-Welcome to the apsi wiki!
+Witamy w dokumentacji projektu SERP tworzonego na przedmiot APSI.
