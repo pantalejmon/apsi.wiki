@@ -1,12 +1,11 @@
 # Technologie użyte w projekcie
+Platforma : Web
 
 ## Frontend
 ### Języki programowania/opisu
 - [JavaScript](https://www.w3schools.com/js/)
 - [HTML](https://www.w3schools.com/html/)
 - [CSS](https://www.w3schools.com/css/)
-### Platforma/Środowisko
-- Web
 ### Zewnętrzne biblioteki
 - [MaterializeCSS](https://materializecss.com/)
 - [Fullcallendar.io](https://fullcalendar.io)
