@@ -13,3 +13,14 @@ W tym celu należy:
 2. wypełnić formularz poprawnymi danymi podanymi podczas rejestracji
 3. kliknąć w przycisk **Zaloguj** znajdujący się w dolnej części formularza
 4. po poprawnym wykonaniu powyższych czynności zostaniemy zalogowani oraz przeniesieni do naszego profilu użytkownika
+
+# Korzystanie z systemu
+## Wspólne
+### Wylogowywanie
+W celu zakończenia bieżącej sesji i wylogowania zalogowanego użytkownika należy z menu nawigacyjnego wybrać element **Wyloguj**.  
+Po wykonaniu tej czynności bieżąca sesja zostanie zakończona, a użytkownik wylogowany. W celu powtórnego dostępu do funkcji takich jak: profil użytkownika, rejestracja i przegląd wizyt wymagane jest ponowne zalogowanie się do systemu.
+
+## Pacjent
+
+
+## Lekarz
