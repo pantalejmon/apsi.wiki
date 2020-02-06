@@ -1,15 +1,13 @@
-### Podstawowe funkcjonalności związane z systemem elektronicznej rejestracji pacjentów
-* Logowanie z wykorzystaniem loginu i hasła
-* Możliwość rejestracji
-* Panel pacjenta
-* Panel lekarza
-* Opcja kontaktu z lekarzem
-
-## Pacjent
+## Podstawowe funkcjonalności związane z systemem elektronicznej rejestracji pacjentów
+* rejestracja nowych użytkowników
+* logowanie z wykorzystaniem loginu i hasła
+* możliwość wylogowania/zakończenia bieżącej sesji zalogowanego użytkownika
+### Funkcjonalności specyficzne dla pacjenta
 * przegląd danych osobowych
 * rejestracja na wizyty
-* przegląd wizyt
-## Lekarz
+* przegląd utworzonych wizyt
+* opcja kontaktu z lekarzem
+### Funkcjonalności specyficzne dla lekarza
 * przegląd danych osobowych
 * rejestracja pacjenta na wizytę
 * przegląd wizyt w kalendarzu
