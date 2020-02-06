@@ -25,6 +25,7 @@ Element ten będzie widoczny jedynie dla zalogowanych użytkowników.
 ### Wylogowywanie
 W celu zakończenia bieżącej sesji i wylogowania zalogowanego użytkownika należy z menu nawigacyjnego wybrać element **Wyloguj**.  
 Po wykonaniu tej czynności bieżąca sesja zostanie zakończona, a użytkownik wylogowany. W celu powtórnego dostępu do funkcji takich jak: profil użytkownika, rejestracja i przegląd wizyt wymagane jest ponowne zalogowanie się do systemu.
+
 ### Przeglądanie danych osobowych
 W celu sprawdzenia danych dotyczących naszego profilu należy:
 1. z menu nawigacyjnego wybrać element **Profil Pacjenta** lub **Profil Lekarza**
@@ -32,5 +33,19 @@ W celu sprawdzenia danych dotyczących naszego profilu należy:
 
 ## Pacjent
 
+### Zapisywanie się na wizytę do lekarza
+W celu zapisania się na wizytę należy:
+1. z menu nawigacyjnego wybrać element **Zarejestruj wizytę**
+2. wypełnić formularz "Nowa wizyta" wymaganymi informacjami
+3. nacisnąć przycisk **Zarejestruj wizytę**
+4. po tej czynności pojawi się komunikat informujący o pomyślnym zarejestrowaniu wizyty lub błędnym wypełnieniu formularza.  
+W przypadku błędnego wypełnienia formularza należy poprawić wprowadzone dane i ponownie wybrać przycisk **Zarejestruj wizytę**
+
+### Przeglądanie umówionych wizyt
+W celu przejrzenia wizyt, na które zapisany jest użytkownik należy:
+1. z menu nawigacyjnego wybrać element **Twoje wizyty**
+2. wyświetlona zostanie lista wszystkich wizyt użytkownika wraz z datą oraz informacją dotyczącą lekarza
 
 ## Lekarz
+
+### Zapisywanie pacjenta na wizytę
